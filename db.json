@@ -1,0 +1,222 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Administrator",
+      "email": "admin@giftscorner.com",
+      "mobile": "9999999999",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "name": "dinesh",
+      "email": "dk@gmail.com",
+      "mobile": "8855336677",
+      "password": "dinesh",
+      "role": "customer",
+      "id": "ykfadNFXbP0"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Birthday Gifts",
+      "slug": "birthday",
+      "image": "https://images.unsplash.com/photo-1464349153735-7db50ed83c84?w=600",
+      "description": "Surprise your loved ones with unforgettable birthday gifts.",
+      "status": true
+    },
+    {
+      "id": "2",
+      "name": "Anniversary Gifts",
+      "slug": "anniversary",
+      "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600",
+      "description": "Celebrate every anniversary with memorable gifts.",
+      "status": true
+    },
+    {
+      "id": "3",
+      "name": "Personalized Gifts",
+      "slug": "personalized",
+      "image": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=600",
+      "description": "Make every gift unique with personal touches.",
+      "status": true
+    },
+    {
+      "id": "4",
+      "name": "Gift Hampers",
+      "slug": "gift-hamper",
+      "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+      "description": "Beautifully packed gift hampers for every celebration.",
+      "status": true
+    }
+  ],
+  "products": [],
+  "orders": [
+    {
+      "userId": "ykfadNFXbP0",
+      "items": [
+        {
+          "userId": "ykfadNFXbP0",
+          "productId": "2",
+          "name": "Birthday Gift Box",
+          "price": 849.15,
+          "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+          "quantity": 1,
+          "id": "JD94A1wJt0Q"
+        },
+        {
+          "userId": "ykfadNFXbP0",
+          "productId": "2",
+          "name": "Birthday Gift Box",
+          "price": 849.15,
+          "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+          "quantity": 1,
+          "id": "1GAG3degqhA"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "dinesh",
+        "mobile": "8855336677",
+        "email": "dk@gmail.com",
+        "address": "secundrabad",
+        "city": "eee",
+        "state": "telangana",
+        "pincode": "500026"
+      },
+      "paymentMethod": "Cash On Delivery",
+      "totalAmount": 1698.3,
+      "status": "Delivered",
+      "orderDate": "8/5/2026",
+      "id": "GwIo0EIDl6w"
+    },
+    {
+      "userId": "ykfadNFXbP0",
+      "items": [
+        {
+          "userId": "ykfadNFXbP0",
+          "productId": "2",
+          "name": "Birthday Gift Box",
+          "price": 849.15,
+          "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+          "quantity": 1,
+          "id": "0G33G6t6EJY"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "dinesh",
+        "mobile": "8855336677",
+        "email": "dk@gmail.com",
+        "address": "secundrabad",
+        "city": "eee",
+        "state": "telangana",
+        "pincode": "500026"
+      },
+      "paymentMethod": "Cash On Delivery",
+      "totalAmount": 849.15,
+      "status": "Delivered",
+      "orderDate": "8/5/2026",
+      "id": "DABdJMYSZzc"
+    },
+    {
+      "userId": "ykfadNFXbP0",
+      "items": [
+        {
+          "userId": "ykfadNFXbP0",
+          "productId": "2",
+          "name": "Birthday Gift Box",
+          "price": 849.15,
+          "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+          "quantity": 1,
+          "id": "Q9Ei6qNC4oo"
+        },
+        {
+          "userId": "ykfadNFXbP0",
+          "productId": "2",
+          "name": "Birthday Gift Box",
+          "price": 849.15,
+          "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+          "quantity": 5,
+          "id": "MFqOiJLZwh8"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "dinesh",
+        "mobile": "8855336677",
+        "email": "dk@gmail.com",
+        "address": "secundrabad",
+        "city": "eee",
+        "state": "telangana",
+        "pincode": "500026"
+      },
+      "paymentMethod": "Cash On Delivery",
+      "totalAmount": 5094.9,
+      "status": "Delivered",
+      "orderDate": "8/5/2026",
+      "id": "ewdYvhYGw1Y"
+    }
+  ],
+  "cart": [
+    {
+      "userId": "ykfadNFXbP0",
+      "productId": null,
+      "name": "Birthday Gift Box",
+      "price": 849.15,
+      "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600",
+      "quantity": 1,
+      "id": "QBemXCg2-ik"
+    }
+  ],
+  "heroBanners": [
+    {
+      "id": "1",
+      "title": "Celebrate Every Moment",
+      "subtitle": "Find the perfect gift for every special occasion.",
+      "buttonText": "Shop Now",
+      "buttonLink": "/birthday",
+      "image": "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=1600"
+    }
+  ],
+  "deliveries": [
+    {
+      "orderId": "GwIo0EIDl6w",
+      "status": "Pending",
+      "id": "Z_R8vxrAR2I"
+    },
+    {
+      "orderId": "DABdJMYSZzc",
+      "status": "Pending",
+      "id": "DqLc8oChS0w"
+    },
+    {
+      "orderId": "ewdYvhYGw1Y",
+      "status": "Pending",
+      "id": "kf5c27Lr_gQ"
+    }
+  ],
+  "offers": [],
+  "testimonials": [],
+  "coupons": [
+    {
+      "id": "1",
+      "code": "SAVE10",
+      "discount": 10,
+      "active": true
+    },
+    {
+      "id": "2",
+      "code": "WELCOME20",
+      "discount": 20,
+      "active": true
+    }
+  ],
+  "addresses": [],
+  "settings": {
+    "websiteName": "GiftsCorner",
+    "email": "admin@giftscorner.com",
+    "phone": "9999999999",
+    "deliveryCharge": 50,
+    "currency": "₹"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
